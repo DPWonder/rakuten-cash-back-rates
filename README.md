@@ -1,6 +1,6 @@
 # Rakuten cash back rates, read daily
 
-One CSV of the headline cash back rate Rakuten shows at about 170 large US stores, read once a day since November 24, 2026.
+One CSV of the headline cash back rate Rakuten shows at about 500 US stores, read once a day since November 24, 2026. The list grew as stores were added: 70 stores on the first day, 170 from November 29, and about 500 from December 3.
 
 - **File:** [`rakuten-rates.csv`](rakuten-rates.csv), columns `date,store,rate`
 - **Updated:** every morning, about 6 AM Pacific
