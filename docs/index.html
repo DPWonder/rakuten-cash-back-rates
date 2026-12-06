@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rakuten cash back rate by store, by day: open dataset (CSV)</title>
+<meta name="description" content="A daily record of the headline cash back rate Rakuten US shows at about 500 stores, from November 24, 2026 onward. One CSV, three columns, CC BY 4.0.">
+<link rel="canonical" href="https://dpwonder.github.io/rakuten-cash-back-rates/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Rakuten cash back rate by store, by day",
+  "alternateName": "rakuten-cash-back-rates",
+  "description": "A daily record of the headline cash back rate that Rakuten (US) shows on the public page of each of about 500 stores, starting November 24, 2026. Each row is one store on one day: date, store, rate. The rate is the text Rakuten shows that day, for example '10%', 'Up to 6%' or 'None'. Read by script once a morning; nothing is typed by hand. The file holds no referral links.",
+  "url": "https://dpwonder.github.io/rakuten-cash-back-rates/",
+  "sameAs": "https://github.com/DPWonder/rakuten-cash-back-rates",
+  "keywords": ["Rakuten", "cash back", "cashback rates", "shopping portal", "retail", "daily time series", "United States"],
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "isAccessibleForFree": true,
+  "temporalCoverage": "2026-11-24/..",
+  "spatialCoverage": "United States",
+  "variableMeasured": ["date", "store", "rate"],
+  "creator": {
+    "@type": "Organization",
+    "name": "Worth the Fee",
+    "url": "https://itsworththefee.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Worth the Fee",
+    "url": "https://itsworththefee.com/"
+  },
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://raw.githubusercontent.com/DPWonder/rakuten-cash-back-rates/main/rakuten-rates.csv"
+    }
+  ]
+}
+</script>
+<style>
+body{font:17px/1.6 system-ui,-apple-system,Segoe UI,sans-serif;max-width:680px;margin:0 auto;padding:32px 16px;color:#1b1b1b;background:#fff}
+h1{font-size:1.7rem;line-height:1.25;margin:0 0 .5em}
+h2{font-size:1.15rem;margin:1.8em 0 .4em}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:6px 10px;border-bottom:1px solid #ddd}
+code,pre{font:14px/1.5 ui-monospace,Menlo,monospace;background:#f4f4f2}
+pre{padding:12px;overflow-x:auto}
+a{color:#0b57d0}
+.small{font-size:.9rem;color:#555}
+@media (prefers-color-scheme:dark){body{background:#151515;color:#e8e8e8}code,pre{background:#242424}th,td{border-color:#3a3a3a}a{color:#8ab4f8}.small{color:#aaa}}
+</style>
+</head>
+<body>
+<h1>Rakuten cash back rate by store, by day</h1>
+<p>An open dataset: what Rakuten US showed as its headline cash back rate at each of about 500 stores, one reading a day, beginning November 24, 2026. It exists because Rakuten shows only today's rate, so nobody can tell from Rakuten's own pages whether 10% at a store is unusual.</p>
+
+<p><a href="https://raw.githubusercontent.com/DPWonder/rakuten-cash-back-rates/main/rakuten-rates.csv"><strong>Download the CSV</strong></a> · <a href="https://github.com/DPWonder/rakuten-cash-back-rates">Repository and notes on GitHub</a></p>
+
+<h2>Columns</h2>
+<table>
+<tr><th>Column</th><th>Holds</th><th>Example</th></tr>
+<tr><td><code>date</code></td><td>The day of the reading (Pacific time)</td><td><code>2026-11-24</code></td></tr>
+<tr><td><code>store</code></td><td>The store's name as Rakuten lists it</td><td><code>Adidas</code></td></tr>
+<tr><td><code>rate</code></td><td>The rate text Rakuten showed that day</td><td><code>Up to 8%</code></td></tr>
+</table>
+
+<h2>Reading the rate column</h2>
+<p>"Up to" means only the best category earns that rate. <code>None</code> means the store's page showed no cash back on that day. A handful of stores pay a flat dollar amount, not a percentage. The number of stores grew over the first ten days (70, then 170, then about 500), so early dates have fewer rows.</p>
+
+<h2>Limits</h2>
+<p>One reading a morning cannot see a rate that rose and fell within the same day. Rakuten may show different rates to different members. A store with no row on a date could not be read that day. "Highest" in anything built on this file means highest since the first reading.</p>
+
+<h2>Who publishes it</h2>
+<p>The file is collected and published by <a href="https://itsworththefee.com/">Worth the Fee</a>, an independent site that answers questions about cash back programs and travel cards. The site shows the same readings as a <a href="https://itsworththefee.com/rakuten-rate-history/">rate history for each store</a>. Worth the Fee is not affiliated with Rakuten. The site earns from disclosed referral links; this dataset contains none.</p>
+
+<h2>Licence</h2>
+<p><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Use it for anything; credit "Worth the Fee". Corrections: team@itsworththefee.com</p>
+
+<p class="small">The file is refreshed every morning. This page describes the dataset and does not change daily.</p>
+</body>
+</html>
