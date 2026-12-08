@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below and link to https://itsworththefee.com/rakuten-rate-history/."
+type: dataset
+title: "Rakuten cash back rates, read daily"
+abstract: "The headline cash back rate Rakuten shows at about 500 US stores, read once a day from each store's public rakuten.com page since 2026-11-24. One CSV with columns date, store, rate."
+authors:
+  - name: "Worth the Fee"
+    website: "https://itsworththefee.com"
+repository-code: "https://github.com/DPWonder/rakuten-cash-back-rates"
+url: "https://itsworththefee.com/rakuten-rate-history/"
+license: CC-BY-4.0
+version: "2026.12"
+date-released: "2026-12-08"
+keywords:
+  - rakuten
+  - cash back
+  - open data
+  - csv
+  - shopping
