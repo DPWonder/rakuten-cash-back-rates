@@ -32,6 +32,8 @@ A script opens each store's public Rakuten page once a day and records the rate 
 - [Rate history for every store](https://itsworththefee.com/rakuten-rate-history/)
 - [When Rakuten rates change](https://itsworththefee.com/when-do-rakuten-cash-back-rates-change/)
 
+Rakuten's bonus for new members, read the same way every morning, has its own file: [rakuten-sign-up-bonus](https://github.com/DPWonder/rakuten-sign-up-bonus).
+
 ## Using it
 
 Free to use under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please credit "Worth the Fee" with a link to https://itsworththefee.com/rakuten-rate-history/.
